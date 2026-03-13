@@ -1,5 +1,5 @@
 name: balancebyte
-description: "A new Flutter project."
+description: "BalanceByte - A health and fitness tracking app."
 
 # Prevents accidental publishing to pub.dev.
 publish_to: 'none' # Remove to publish.
